@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Tasya Aulia Putri</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<!-- CSS EKSTERNAL -->
+<link rel="stylesheet" href="Style.css">
+<!-- CSS INTERNAL -->
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--kartu);border-bottom:1px solid var(--garis)}
+nav .wadah{display:flex;flex-wrap:wrap;gap:4px 22px;padding-top:12px;padding-bottom:12px}
+nav a{text-decoration:none;font-weight:600}
+header{background:var(--langit);padding:56px 0}
+header .wadah{display:grid;grid-template-columns:1fr 280px;gap:40px;align-items:center}
+h1{font-size:clamp(2.6rem,8vw,4.8rem);letter-spacing:-.02em}
+header p{margin:16px 0 24px;max-width:34ch;font-size:1.2rem}
+.tombol{display:inline-block;padding:11px 20px;margin:0 8px 8px 0;border:2px solid var(--ungu);border-radius:30px;font-weight:700;text-decoration:none}
+.tombol.utama{background:var(--ungu);color:#250202}
+#foto-profil{width:100%;height:350px;object-fit:cover;border-radius:140px 140px 16px 16px;border:8px solid #fff;box-shadow:14px 14px 0 var(--ungu)}
+section{padding-top:64px;scroll-margin-top:40px}
+h2{font-size:2rem;margin-bottom:22px}
+h3{font-size:1.15rem;color:var(--ungu);margin-bottom:6px}
+.dua{display:grid;grid-template-columns:1fr;gap:32px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px}
+dt{font-weight:700}
+ul{padding-left:20px}
+.baris{border-top:2px solid var(--garis)}
+.baris>div{display:grid;grid-template-columns:220px 1fr;gap:6px 24px;padding:20px 0;border-bottom:1px solid var(--garis)}
+blockquote{margin-top:64px;background:var(--ungu);color:#f7f2f2;border-radius:18px;padding:40px 30px;font:800 clamp(1.5rem,4vw,2.3rem)/1.25 'Bricolage Grotesque',sans-serif;text-align:center}
+footer{margin-top:64px;background:var(--tinta);color:#380404;padding:32px 0;overflow-wrap:anywhere}
+footer a{color:#2b0101}
+@media (max-width:700px){
+  header{padding:36px 0 48px}
+  header .wadah,.dua,.baris>div{grid-template-columns:1fr}
+  #foto-profil{max-width:280px;display:block;margin:auto;order:-1}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wadah">
+  <a href="#tentang">Tentang</a><a href="#akademis">Akademis</a><a href="#rencana">Rencana</a><a href="#kontak">Kontak</a>
+</div></nav>
+
+<header>
+  <div class="wadah">
+    <div>
+      <h2>Tasya Aulia Putri</h2>
+      <!-- CSS INLINE -->
+      <p style="color:#fcfcfc;font-weight:600;">Mahasiswa Sistem Informasi.</p><p>Angkatan 2025</p>
+    </div>
+    <img id="foto-profil" src="foto6.jpeg" alt="Foto Profil Tasya">
+  </div>
+</header>
+
+<main class="wadah">
+  <section id="tentang">
+    <h2>Tentang saya</h2>
+    <div class="dua">
+      <dl>
+        <dt>Panggilan</dt><dd>Tasya</dd>
+        <dt>Asal</dt><dd>Pasaman Barat, Sumatra Barat</dd>
+        <dt>Tinggal</dt><dd>Sialang</dd>
+        <dt>Hobi</dt><dd>Nonton film, mendengarkan musik, nyanyi</dd>
+        <dt>Gambar Diri</dt><dd>Saya punya rasa ingin tahu yang tinggi dan mau mencoba hal-hal baru.</dd>
+        <dt>Kegiatan Diluar Kampus</dt><dd>Di luar kuliah, saya membantu orang tua, nongkrong, dan berolahraga.</dd>
+      </div>
+    </div>
+  </section>
+
+  <section id="akademis">
+    <h2>Latar belakang akademis</h2>
+    <div class="baris">
+      <div><h3>Asal sekolah</h3><p>SMA AL-ISTIQOMAH, jurusan IPS.</p></div>
+      <div><h3>Alasan memilih SI</h3><p>Saya tertarik pada pertemuan antara bisnis dan teknologi, dan ingin membantu organisasi mengelola data dengan lebih baik.</p></div>
+      <div><h3>Pemahaman awal</h3><p>Sistem Informasi mempelajari pembuatan web, basis data, pemrograman, dan pengelolaan sistem untuk mendukung proses bisnis.</p></div>
+    </div>
+  </section>
+
+  <section id="rencana">
+    <h2>Rencana dan gaya belajar</h2>
+    <div class="baris">
+      <div><h3>Rencana karier</h3><p>Menjadi system analyst atau data analyst di perusahaan teknologi.</p></div>
+      <div><h3>Target</h3><p>IPK 4,00 dan lulus tepat waktu.</p></div>
+      <div><h3>Gaya belajar</h3><p>Lebih paham lewat praktik langsung dibanding teori.</p></div>
+      <div><h3>Tantangan saya</h3><p>Materi pemrograman yang sulit, serta membagi waktu antara kuliah dan kegiatan lain.</p></div>
+    </div>
+  </section>
+
+  <blockquote>Setiap error yang kamu selesaikan membuatmu selangkah lebih hebat.</blockquote>
+</main>
+
+<footer id="kontak">
+  <div class="wadah">
+    <address style="font-style:normal;">
+      Email: <a href="mailto:tasyaauliaputriie@gmail.com">tasyaauliaputriie@gmail.com</a><br>
+      Instagram: <a href="https://www.instagram.com/tsyaauliaputri_" target="_blank" rel="noopener">@tsyaauliaputri_</a>
+    </address>
+    <small>&copy; 2026 Tasya Aulia Putri. Semua hak dilindungi.</small>
+  </div>
+</footer>
+</body>
+</html>
